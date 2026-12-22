@@ -83,7 +83,17 @@ public class MainActivity extends AppCompatActivity implements SinhVienAdapter.O
  
         fab.setOnClickListener(v -> moForm.launch(FormActivity.intentThemMoi(this)));
  
+        if (savedInstanceState != null) {
+            tuKhoa = savedInstanceState.getString("tuKhoa", "");
+            kieuSapXep = savedInstanceState.getInt("sapXep", SinhVienDao.SX_HO_TEN);
+        }
         napLai();
+    }
+
+    @Override protected void onSaveInstanceState(Bundle out) {
+        out.putString("tuKhoa", tuKhoa);
+        out.putInt("sapXep", kieuSapXep);
+        super.onSaveInstanceState(out);
     }
  
     // ------------------------------------------------------------- menu ----
@@ -110,6 +120,12 @@ public class MainActivity extends AppCompatActivity implements SinhVienAdapter.O
                     return true;
                 }
             });
+        }
+        if (sv != null && !tuKhoa.isEmpty()) {
+            String tuKhoaDaLuu = tuKhoa;
+            mTim.expandActionView();
+            sv.setQuery(tuKhoaDaLuu, false);
+            sv.clearFocus();
         }
         return true;
     }

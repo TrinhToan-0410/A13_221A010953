@@ -35,7 +35,7 @@
             android:layout_height="wrap_content"
             android:hint="@string/hint_ma_sv"
             android:importantForAutofill="no"
-            android:inputType="number"
+            android:inputType="textCapCharacters"
             android:maxLength="12" />
  
         <TextView

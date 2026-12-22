@@ -8,6 +8,27 @@ import static androidx.test.espresso.action.ViewActions.*;
 import static androidx.test.espresso.matcher.ViewMatchers.*;
 import static androidx.test.espresso.assertion.ViewAssertions.matches;
 public class FunctionalTest {
+ @Test public void studentIdAllowsLetters() {
+  try(ActivityScenario<FormActivity> s=ActivityScenario.launch(FormActivity.class)) {
+   onView(withId(R.id.edtMaSv)).perform(typeText("221A010953"),closeSoftKeyboard());
+   onView(withId(R.id.edtMaSv)).check(matches(withText("221A010953")));
+  }
+ }
+ @Test public void searchSurvivesRecreate() {
+  try(ActivityScenario<MainActivity> s=ActivityScenario.launch(MainActivity.class)) {
+   s.onActivity(a->{
+    android.view.Menu menu=((androidx.appcompat.widget.Toolbar)a.findViewById(R.id.toolbar)).getMenu();
+    menu.findItem(R.id.action_tim).expandActionView();
+    ((androidx.appcompat.widget.SearchView)menu.findItem(R.id.action_tim).getActionView()).setQuery("7941886949",false);
+   });
+   s.recreate();
+   s.onActivity(a->{
+    android.view.Menu menu=((androidx.appcompat.widget.Toolbar)a.findViewById(R.id.toolbar)).getMenu();
+    assertEquals("7941886949",((androidx.appcompat.widget.SearchView)menu.findItem(R.id.action_tim).getActionView()).getQuery().toString());
+    assertEquals(1,((androidx.recyclerview.widget.RecyclerView)a.findViewById(R.id.rvSinhVien)).getAdapter().getItemCount());
+   });
+  }
+ }
  @Test public void csvContainsMigratedSeed() {
   try(ActivityScenario<MainActivity> s=ActivityScenario.launch(MainActivity.class)) {
    s.onActivity(a->{
