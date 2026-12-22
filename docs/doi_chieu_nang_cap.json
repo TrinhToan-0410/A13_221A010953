@@ -1,0 +1,84 @@
+{
+  "before": {
+    "version": 1,
+    "columns": [
+      "id",
+      "ma_sv",
+      "ho_ten",
+      "lop",
+      "diem"
+    ],
+    "rows": [
+      {
+        "id": 1,
+        "ma_sv": "221A010953",
+        "ho_ten": "Nguyễn Văn A",
+        "lop": "CNTT K22",
+        "diem": 8.5
+      },
+      {
+        "id": 2,
+        "ma_sv": "2201234568",
+        "ho_ten": "Trần Thị B",
+        "lop": "CNTT K22",
+        "diem": 7
+      },
+      {
+        "id": 3,
+        "ma_sv": "2201234569",
+        "ho_ten": "Lê Văn C",
+        "lop": "CNTT K22",
+        "diem": 9.2
+      },
+      {
+        "id": 4,
+        "ma_sv": "7941886949",
+        "ho_ten": "Kiem thu A12",
+        "lop": "LAB_TEST",
+        "diem": 8.5
+      }
+    ]
+  },
+  "after": {
+    "version": 2,
+    "columns": [
+      "id",
+      "ma_sv",
+      "ho_ten",
+      "lop",
+      "diem",
+      "email"
+    ],
+    "rows": [
+      {
+        "id": 1,
+        "ma_sv": "221A010953",
+        "ho_ten": "Nguyễn Văn A",
+        "lop": "CNTT K22",
+        "diem": 8.5
+      },
+      {
+        "id": 2,
+        "ma_sv": "2201234568",
+        "ho_ten": "Trần Thị B",
+        "lop": "CNTT K22",
+        "diem": 7
+      },
+      {
+        "id": 3,
+        "ma_sv": "2201234569",
+        "ho_ten": "Lê Văn C",
+        "lop": "CNTT K22",
+        "diem": 9.2
+      },
+      {
+        "id": 4,
+        "ma_sv": "7941886949",
+        "ho_ten": "Kiem thu A12",
+        "lop": "LAB_TEST",
+        "diem": 8.5
+      }
+    ]
+  },
+  "allExistingRowsPreserved": true
+}
