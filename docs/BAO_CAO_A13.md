@@ -24,3 +24,5 @@ Kiểm thử bổ sung 23/12/2026 trên Medium Phone API 37.1: runner đạt 4/4
 CSV được kiểm tra BOM UTF-8, tiếng Việt, dấu phẩy và dấu nháy kép trong tên. Nâng cấp A12 → A13 được đối chiếu riêng: [minh chứng nâng cấp](doi_chieu_nang_cap.json) giữ 4 bản ghi cũ và thêm email ở phiên bản 2.
 
 Chi tiết, log và ảnh: [kiểm thử bổ sung](KIEM_THU_BO_SUNG_2026-12-23.md). Ca bổ sung dùng package `.remaining` riêng, có guard bảo vệ ứng dụng chính. Không phát hiện lỗi ứng dụng trong các ca trên; chưa có video demo hoặc xác nhận trên mọi thiết bị Android.
+
+Hạ tầng đã được sửa tiếp: scaffold dùng applicationId của biến thể, các test chức năng tự tạo fixture và có script chạy cách ly được theo dõi trong repo. Toàn bộ instrumentation trên dữ liệu sạch đạt 10/10 (1 kiểm tra package + 9 chức năng), không skip. Xem [hướng dẫn và log](HA_TANG_KIEM_THU.md).

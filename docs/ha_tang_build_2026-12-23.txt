@@ -1,0 +1,106 @@
+Calculating task graph as no cached configuration is available for tasks: :app:assembleRemaining :app:assembleRemainingAndroidTest :app:lintRemaining
+> Task :app:generateRemainingAndroidTestAssets UP-TO-DATE
+> Task :app:generateRemainingAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preRemainingBuild UP-TO-DATE
+> Task :app:preRemainingAndroidTestBuild SKIPPED
+> Task :app:mergeRemainingNativeDebugMetadata NO-SOURCE
+> Task :app:generateRemainingResources
+> Task :app:mapRemainingSourceSetPaths
+> Task :app:createRemainingCompatibleScreenManifests
+> Task :app:desugarRemainingFileDependencies
+> Task :app:extractDeepLinksRemaining
+> Task :app:processRemainingNavigationResources
+> Task :app:javaPreCompileRemaining
+> Task :app:generateRemainingBuildConfig
+> Task :app:compileRemainingNavigationResources
+> Task :app:checkRemainingDuplicateClasses
+> Task :app:writeRemainingAppMetadata
+> Task :app:checkRemainingAarMetadata
+> Task :app:generateRemainingAndroidTestResources
+> Task :app:mergeRemainingJniLibFolders
+> Task :app:mergeLibDexRemaining
+> Task :app:mergeRemainingAssets
+> Task :app:processRemainingAndroidTestNavigationResources
+> Task :app:mergeRemainingNativeLibs NO-SOURCE
+> Task :app:mergeRemainingAndroidTestManifest
+> Task :app:packageRemainingAndroidTestResources
+> Task :app:writeRemainingSigningConfigVersions
+> Task :app:validateSigningRemaining
+> Task :app:compressRemainingAssets
+> Task :app:stripRemainingDebugSymbols NO-SOURCE
+> Task :app:javaPreCompileRemainingAndroidTest
+> Task :app:checkRemainingAndroidTestAarMetadata
+> Task :app:mergeRemainingAndroidTestAssets
+> Task :app:packageRemainingResources
+> Task :app:desugarRemainingAndroidTestFileDependencies
+> Task :app:processRemainingAndroidTestManifest
+> Task :app:processRemainingMainManifest
+> Task :app:compressRemainingAndroidTestAssets
+> Task :app:generateRemainingAndroidTestBuildConfig
+> Task :app:checkRemainingAndroidTestDuplicateClasses
+> Task :app:processRemainingManifest
+> Task :app:validateSigningRemainingAndroidTest
+> Task :app:mergeRemainingAndroidTestJniLibFolders
+> Task :app:mapRemainingAndroidTestSourceSetPaths
+> Task :app:compileRemainingAndroidTestNavigationResources
+> Task :app:processRemainingManifestForPackage
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :app:preRemainingUnitTestBuild UP-TO-DATE
+> Task :app:mergeRemainingAndroidTestNativeLibs NO-SOURCE
+> Task :app:writeRemainingAndroidTestSigningConfigVersions
+> Task :app:stripRemainingAndroidTestDebugSymbols NO-SOURCE
+> Task :app:parseRemainingAndroidTestLocalResources
+> Task :app:parseRemainingLocalResources
+> Task :app:mergeLibDexRemainingAndroidTest
+> Task :app:generateRemainingRFile
+> Task :app:compileRemainingKotlin NO-SOURCE
+> Task :app:processRemainingJavaRes NO-SOURCE
+> Task :app:generateRemainingAndroidTestRFile
+> Task :app:mergeExtDexRemainingAndroidTest
+> Task :app:generateRemainingGlobalSynthetics
+> Task :app:mergeRemainingAndroidTestResources
+
+> Task :app:compileRemainingJavaWithJavac
+Note: C:\dev\LTDD\A13\app\src\main\java\vn\edu\vhu\ltdd\a13crud\FormActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :app:generateRemainingAndroidTestGlobalSynthetics
+> Task :app:generateRemainingLintReportModel
+> Task :app:processRemainingAndroidTestResources
+> Task :app:mergeRemainingJavaResource
+> Task :app:mergeExtDexRemaining
+> Task :app:mergeRemainingResources
+> Task :app:processRemainingResources
+> Task :app:bundleRemainingClassesToCompileJar
+> Task :app:compileRemainingAndroidTestKotlin NO-SOURCE
+> Task :app:processRemainingAndroidTestJavaRes NO-SOURCE
+> Task :app:generateRemainingUnitTestLintModel
+> Task :app:generateRemainingAndroidTestLintModel
+> Task :app:mergeRemainingAndroidTestJavaResource
+> Task :app:dexBuilderRemaining
+> Task :app:mergeProjectDexRemaining
+> Task :app:compileRemainingAndroidTestJavaWithJavac
+> Task :app:lintAnalyzeRemainingUnitTest
+> Task :app:packageRemaining
+> Task :app:assembleRemaining
+> Task :app:createRemainingApkListingFileRedirect
+> Task :app:dexBuilderRemainingAndroidTest
+> Task :app:mergeProjectDexRemainingAndroidTest
+> Task :app:packageRemainingAndroidTest
+> Task :app:assembleRemainingAndroidTest
+> Task :app:createRemainingAndroidTestApkListingFileRedirect
+> Task :app:lintAnalyzeRemainingAndroidTest
+> Task :app:lintAnalyzeRemaining
+
+> Task :app:lintReportRemaining
+Wrote HTML report to file:///C:/dev/LTDD/A13/app/build/reports/lint-results-remaining.html
+Wrote SARIF report to file:///C:/dev/LTDD/A13/app/build/reports/lint-results-remaining.sarif
+
+> Task :app:lintRemaining
+
+[Incubating] Problems report is available at: file:///C:/dev/LTDD/A13/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 7s
+74 actionable tasks: 73 executed, 1 up-to-date
+Configuration cache entry stored.

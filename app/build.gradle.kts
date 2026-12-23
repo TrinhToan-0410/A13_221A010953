@@ -3,6 +3,8 @@ plugins {
 }
 
 android {
+    buildFeatures { buildConfig = true }
+    testBuildType = providers.gradleProperty("testBuildType").orElse("debug").get()
     namespace = "vn.edu.vhu.ltdd.a13crud"
     compileSdk {
         version = release(37)
@@ -19,6 +21,11 @@ android {
     }
 
     buildTypes {
+        create("remaining") {
+            initWith(getByName("debug"))
+            applicationIdSuffix = ".remaining"
+            matchingFallbacks += listOf("debug")
+        }
         release {
             optimization {
                 enable = false
